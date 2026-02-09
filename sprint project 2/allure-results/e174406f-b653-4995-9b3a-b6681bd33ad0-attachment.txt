@@ -1,0 +1,15 @@
+Profile opened
+Basic profile opened
+Name updated to: sanjana
+Email updated to: sanjana@gmail.com
+Profile saved
+Profile opened
+Basic profile opened
+Name updated to: navya
+Email updated to: navya@gmail.com
+Profile saved
+Profile opened
+Basic profile opened
+Name updated to: None
+Email updated to: None
+Profile saved
